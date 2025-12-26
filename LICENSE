@@ -1,0 +1,56 @@
+MATLAB Serial Robot Kinematics Toolbox
+Academic and Research Use License
+
+Copyright (c) 2024 Baraa Lazkani
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use
+the Software for academic, educational, and research purposes only, subject to
+the following conditions:
+
+1. ATTRIBUTION REQUIREMENT:
+   All academic publications, research papers, theses, dissertations, or other
+   scholarly works that use this Software must cite it as follows:
+
+   Lazkani, B. (2024). MATLAB Serial Robot Kinematics Toolbox.
+   GitHub repository: https://github.com/BaraaLazkani/matlab-robot-kinematics
+
+2. NON-COMMERCIAL USE:
+   The Software may NOT be used for commercial purposes without explicit written
+   permission from the copyright holder. Commercial purposes include, but are not
+   limited to:
+   - Use in commercial products or services
+   - Use by for-profit organizations for product development
+   - Consulting services using this Software
+   - Any use where revenue is generated directly or indirectly from the Software
+
+3. REDISTRIBUTION:
+   - Redistribution of source code must retain this license notice, the above
+     copyright notice, and the attribution requirement.
+   - Modified versions must be clearly marked as such and may not be presented
+     as the original Software.
+   - Any redistribution must include this LICENSE file.
+
+4. MODIFICATION AND DERIVATIVE WORKS:
+   - Modifications and derivative works are permitted for academic and research
+     purposes only.
+   - Modified versions must retain the original attribution and include notice
+     of the modifications made.
+   - Derivative works must be released under this same license.
+
+5. NO WARRANTY:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+6. COMMERCIAL LICENSING:
+   For commercial use, please contact:
+   Baraa Lazkani
+   Email: lazkani.baraa.official@gmail.com
+
+By using this Software, you agree to comply with all terms and conditions of
+this license.

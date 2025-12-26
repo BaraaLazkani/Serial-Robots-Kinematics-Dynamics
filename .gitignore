@@ -1,0 +1,36 @@
+# Claude Code specific files
+CLAUDE.md
+.claude/
+
+# MATLAB specific
+*.asv
+*.m~
+*.mex*
+*.slxc
+slprj/
+*.autosave
+
+# MATLAB compiled files
+*.p
+
+# Simulink
+*.slx.autosave
+
+# Session files
+octave-workspace
+matlab_crash_dump.*
+
+# Code generation
+codegen/
+
+# Cache and temporary files
+*.cache
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+*~
+
+# Old codebase (if present)
+Serial-Robotic-Kinematics-Dynamics-Suite-main/
